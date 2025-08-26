@@ -1,0 +1,8 @@
+{
+    "query": "<img src='../tasks/blink_viscorr/processed/val_Visual_Correspondence_79/image1.jpg'> <img src='../tasks/blink_viscorr/processed/val_Visual_Correspondence_79/image2.jpg'> A point is circled on the first image, labeled with REF. We change the camera position or lighting and shoot the second image. You are given multiple red-circled points on the second image, choices of \"A, B, C, D\" are drawn beside each circle. Which point on the second image corresponds to the point in the first image? Select from the following options.\n(A) Point A\n(B) Point B\n(C) Point C\n(D) Point D",
+    "images": [
+        "../tasks/blink_viscorr/processed/val_Visual_Correspondence_79/image1.jpg",
+        "../tasks/blink_viscorr/processed/val_Visual_Correspondence_79/image2.jpg"
+    ],
+    "answer": "(A)"
+}

@@ -1,0 +1,30 @@
+{
+    "target_object": [
+        "blue truck",
+        "white vehicle"
+    ],
+    "bbox": [
+        [
+            1429,
+            688,
+            83,
+            35
+        ],
+        [
+            1193,
+            717,
+            80,
+            30
+        ]
+    ],
+    "question": "Is the blue truck on the left or right side of the white vehicle?",
+    "options": [
+        "The blue truck is on the right side of the white vehicle.",
+        "The blue truck is on the left side of the white vehicle."
+    ],
+    "query": "<img src='../tasks/vstar/processed/relative_position@sa_23264/sa_23264.jpg'> Is the blue truck on the left or right side of the white vehicle? Options: (A) The blue truck is on the right side of the white vehicle. (B) The blue truck is on the left side of the white vehicle.",
+    "images": [
+        "../tasks/vstar/processed/relative_position@sa_23264/sa_23264.jpg"
+    ],
+    "answer": "(A)"
+}
